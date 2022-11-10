@@ -1,4 +1,4 @@
-Welcome to the TaskBoard wiki!
+# Welcome to the TaskBoard wiki!
 
 TaskBoard is a Task Board Agent-Based Model programmed in NetLogo.
 
